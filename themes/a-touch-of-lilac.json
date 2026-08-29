@@ -162,6 +162,11 @@
             "font_style": null,
             "font_weight": null
           },
+          "constant.builtin": {
+            "color": "#9b5fe0",
+            "font_style": null,
+            "font_weight": null
+          },
           "constructor": {
             "color": "#b4df51",
             "font_style": "italic",
@@ -177,12 +182,52 @@
             "font_style": "italic",
             "font_weight": null
           },
+          "function.builtin": {
+            "color": "#0aacc5",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "function.method": {
+            "color": "#b4df51",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "function.special.definition": {
+            "color": "#b4df51",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "property.json_key": {
+            "color": "#b4df51",
+            "font_style": null,
+            "font_weight": null
+          },
           "boolean": {
             "color": "#9b5fe0",
             "font_style": null,
             "font_weight": 700
           },
           "keyword": {
+            "color": "#ff58ab",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "keyword.control": {
+            "color": "#ff58ab",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "keyword.declaration": {
+            "color": "#0aacc5",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "keyword.import": {
+            "color": "#ff58ab",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "keyword.operator": {
             "color": "#ff58ab",
             "font_style": null,
             "font_weight": 700
@@ -198,7 +243,37 @@
             "font_weight": null
           },
           "property": {
+            "color": "#f5f2f8",
+            "font_style": null,
+            "font_weight": null
+          },
+          "property.name": {
             "color": "#b4df51",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation": {
+            "color": "#f5f2f8",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.bracket": {
+            "color": "#f5f2f8",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.delimiter": {
+            "color": "#f5f2f8",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.list_marker": {
+            "color": "#9b5fe0",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.special": {
+            "color": "#f5f2f8",
             "font_style": null,
             "font_weight": null
           },
@@ -242,7 +317,22 @@
             "font_style": "italic",
             "font_weight": null
           },
+          "type.builtin": {
+            "color": "#0aacc5",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "type.class": {
+            "color": "#b4df51",
+            "font_style": "italic",
+            "font_weight": null
+          },
           "variable": {
+            "color": "#cdfcff",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "variable.parameter": {
             "color": "#cdfcff",
             "font_style": "italic",
             "font_weight": null
@@ -413,6 +503,11 @@
             "font_style": null,
             "font_weight": null
           },
+          "constant.builtin": {
+            "color": "#9b5fe0",
+            "font_style": null,
+            "font_weight": null
+          },
           "constructor": {
             "color": "#b4df51",
             "font_style": null,
@@ -428,12 +523,52 @@
             "font_style": null,
             "font_weight": null
           },
+          "function.builtin": {
+            "color": "#0aacc5",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "function.method": {
+            "color": "#b4df51",
+            "font_style": null,
+            "font_weight": null
+          },
+          "function.special.definition": {
+            "color": "#b4df51",
+            "font_style": null,
+            "font_weight": null
+          },
+          "property.json_key": {
+            "color": "#b4df51",
+            "font_style": null,
+            "font_weight": null
+          },
           "boolean": {
             "color": "#9b5fe0",
             "font_style": null,
             "font_weight": 700
           },
           "keyword": {
+            "color": "#ff58ab",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "keyword.control": {
+            "color": "#ff58ab",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "keyword.declaration": {
+            "color": "#0aacc5",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "keyword.import": {
+            "color": "#ff58ab",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "keyword.operator": {
             "color": "#ff58ab",
             "font_style": null,
             "font_weight": 700
@@ -449,7 +584,37 @@
             "font_weight": null
           },
           "property": {
+            "color": "#f5f2f8",
+            "font_style": null,
+            "font_weight": null
+          },
+          "property.name": {
             "color": "#b4df51",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation": {
+            "color": "#f5f2f8",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.bracket": {
+            "color": "#f5f2f8",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.delimiter": {
+            "color": "#f5f2f8",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.list_marker": {
+            "color": "#9b5fe0",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.special": {
+            "color": "#f5f2f8",
             "font_style": null,
             "font_weight": null
           },
@@ -493,7 +658,22 @@
             "font_style": null,
             "font_weight": null
           },
+          "type.builtin": {
+            "color": "#0aacc5",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "type.class": {
+            "color": "#b4df51",
+            "font_style": null,
+            "font_weight": null
+          },
           "variable": {
+            "color": "#cdfcff",
+            "font_style": null,
+            "font_weight": null
+          },
+          "variable.parameter": {
             "color": "#cdfcff",
             "font_style": null,
             "font_weight": null
